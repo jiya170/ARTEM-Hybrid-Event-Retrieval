@@ -1,0 +1,32 @@
+[
+  {
+    "q_idx": 1,
+    "cue": "(t, *, *, *)",
+    "cue_completed": "{January 05, 2024}",
+    "retrieval_type": "Content"
+  },
+  {
+    "q_idx": 2,
+    "cue": "(*, e, *, *)",
+    "cue_completed": "{Alice}",
+    "retrieval_type": "Content"
+  },
+  {
+    "q_idx": 3,
+    "cue": "(*, *, c, *)",
+    "cue_completed": "{machine learning}",
+    "retrieval_type": "Content"
+  },
+  {
+    "q_idx": 4,
+    "cue": "(*, l, *, *)",
+    "cue_completed": "{Computer Lab}",
+    "retrieval_type": "Entities"
+  },
+  {
+    "q_idx": 5,
+    "cue": "(t, *, *, *)",
+    "cue_completed": "{January 20, 2024}",
+    "retrieval_type": "Content"
+  }
+]

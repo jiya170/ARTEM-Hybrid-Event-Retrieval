@@ -1,0 +1,46 @@
+{
+  "spaces": {
+    "method": "min_max_per_vector",
+    "original_range": [
+      -0.21288862824440002,
+      0.18513521552085876
+    ],
+    "normalized_range": [
+      0.0,
+      1.0
+    ],
+    "mean": 0.4814911186695099,
+    "std": 0.1660880744457245
+  },
+  "entities": {
+    "method": "min_max_per_vector",
+    "original_range": [
+      -0.1482759714126587,
+      0.26604607701301575
+    ],
+    "normalized_range": [
+      0.0,
+      1.0
+    ],
+    "mean": 0.3626348376274109,
+    "std": 0.14195646345615387
+  },
+  "content": {
+    "method": "min_max_per_vector",
+    "original_range": [
+      -0.15756340324878693,
+      0.18891862034797668
+    ],
+    "normalized_range": [
+      0.0,
+      1.0
+    ],
+    "mean": 0.4831254780292511,
+    "std": 0.1824028342962265
+  },
+  "time": {
+    "min": 1704047400.0,
+    "max": 1705689000.0,
+    "null_count": 0
+  }
+}

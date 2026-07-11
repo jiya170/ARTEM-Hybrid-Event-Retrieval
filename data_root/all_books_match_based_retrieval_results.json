@@ -1,0 +1,520 @@
+{
+  "1": {
+    "retrieval_results": [
+      {
+        "query": "when did alice met bob",
+        "results": {
+          "top_k_events_time_sorted": [
+            {
+              "chapter": 1,
+              "time": [
+                "January 01, 2024"
+              ],
+              "spaces": "University Library",
+              "entities": "Alice",
+              "content": "Alice arrived at the University Library.",
+              "post_entities": [],
+              "retrieval_info": {
+                "node_id": 1,
+                "primary_score": 0.7513882172612252,
+                "match_scores": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.7513882172612252
+                ],
+                "avg_match": 0.1878470543153063,
+                "weighted_match": 0.7513882172612252,
+                "vigilance_passed": true,
+                "is_empty_event": false
+              },
+              "normalized_time": 0
+            },
+            {
+              "chapter": 2,
+              "time": [
+                "January 05, 2024"
+              ],
+              "spaces": "AI Lab",
+              "entities": "Alice",
+              "content": "Alice met Bob to discuss machine learning.",
+              "post_entities": [
+                "Bob"
+              ],
+              "retrieval_info": {
+                "node_id": 2,
+                "primary_score": 0.8839490896341397,
+                "match_scores": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.8839490896341397
+                ],
+                "avg_match": 0.2209872724085349,
+                "weighted_match": 0.8839490896341397,
+                "vigilance_passed": true,
+                "is_empty_event": false
+              },
+              "normalized_time": 0.21052631578947367
+            },
+            {
+              "chapter": 3,
+              "time": [
+                "January 10, 2024"
+              ],
+              "spaces": "Seminar Hall",
+              "entities": "Bob",
+              "content": "Bob presented his research.",
+              "post_entities": [],
+              "retrieval_info": {
+                "node_id": 3,
+                "primary_score": 0.8120008996222138,
+                "match_scores": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.8120008996222138
+                ],
+                "avg_match": 0.20300022490555344,
+                "weighted_match": 0.8120008996222138,
+                "vigilance_passed": true,
+                "is_empty_event": false
+              },
+              "normalized_time": 0.47368421052631576
+            },
+            {
+              "chapter": 4,
+              "time": [
+                "January 15, 2024"
+              ],
+              "spaces": "Computer Lab",
+              "entities": "Alice",
+              "content": "Alice and Charlie completed the ARTEM project.",
+              "post_entities": [
+                "Charlie"
+              ],
+              "retrieval_info": {
+                "node_id": 4,
+                "primary_score": 0.7523390851591012,
+                "match_scores": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.7523390851591012
+                ],
+                "avg_match": 0.1880847712897753,
+                "weighted_match": 0.7523390851591012,
+                "vigilance_passed": true,
+                "is_empty_event": false
+              },
+              "normalized_time": 0.7368421052631579
+            }
+          ],
+          "top_k_events_match_sorted": [
+            {
+              "chapter": 2,
+              "time": [
+                "January 05, 2024"
+              ],
+              "spaces": "AI Lab",
+              "entities": "Alice",
+              "content": "Alice met Bob to discuss machine learning.",
+              "post_entities": [
+                "Bob"
+              ],
+              "retrieval_info": {
+                "node_id": 2,
+                "primary_score": 0.8839490896341397,
+                "match_scores": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.8839490896341397
+                ],
+                "avg_match": 0.2209872724085349,
+                "weighted_match": 0.8839490896341397,
+                "vigilance_passed": true,
+                "is_empty_event": false
+              },
+              "normalized_time": 0.21052631578947367
+            },
+            {
+              "chapter": 3,
+              "time": [
+                "January 10, 2024"
+              ],
+              "spaces": "Seminar Hall",
+              "entities": "Bob",
+              "content": "Bob presented his research.",
+              "post_entities": [],
+              "retrieval_info": {
+                "node_id": 3,
+                "primary_score": 0.8120008996222138,
+                "match_scores": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.8120008996222138
+                ],
+                "avg_match": 0.20300022490555344,
+                "weighted_match": 0.8120008996222138,
+                "vigilance_passed": true,
+                "is_empty_event": false
+              },
+              "normalized_time": 0.47368421052631576
+            },
+            {
+              "chapter": 4,
+              "time": [
+                "January 15, 2024"
+              ],
+              "spaces": "Computer Lab",
+              "entities": "Alice",
+              "content": "Alice and Charlie completed the ARTEM project.",
+              "post_entities": [
+                "Charlie"
+              ],
+              "retrieval_info": {
+                "node_id": 4,
+                "primary_score": 0.7523390851591012,
+                "match_scores": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.7523390851591012
+                ],
+                "avg_match": 0.1880847712897753,
+                "weighted_match": 0.7523390851591012,
+                "vigilance_passed": true,
+                "is_empty_event": false
+              },
+              "normalized_time": 0.7368421052631579
+            },
+            {
+              "chapter": 1,
+              "time": [
+                "January 01, 2024"
+              ],
+              "spaces": "University Library",
+              "entities": "Alice",
+              "content": "Alice arrived at the University Library.",
+              "post_entities": [],
+              "retrieval_info": {
+                "node_id": 1,
+                "primary_score": 0.7513882172612252,
+                "match_scores": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.7513882172612252
+                ],
+                "avg_match": 0.1878470543153063,
+                "weighted_match": 0.7513882172612252,
+                "vigilance_passed": true,
+                "is_empty_event": false
+              },
+              "normalized_time": 0
+            }
+          ],
+          "all_vigilant_events_time_sorted": [
+            {
+              "chapter": 1,
+              "time": [
+                "January 01, 2024"
+              ],
+              "spaces": "University Library",
+              "entities": "Alice",
+              "content": "Alice arrived at the University Library.",
+              "post_entities": [],
+              "retrieval_info": {
+                "node_id": 1,
+                "primary_score": 0.7513882172612252,
+                "match_scores": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.7513882172612252
+                ],
+                "avg_match": 0.1878470543153063,
+                "weighted_match": 0.7513882172612252,
+                "vigilance_passed": true,
+                "is_empty_event": false
+              },
+              "normalized_time": 0
+            },
+            {
+              "chapter": 2,
+              "time": [
+                "January 05, 2024"
+              ],
+              "spaces": "AI Lab",
+              "entities": "Alice",
+              "content": "Alice met Bob to discuss machine learning.",
+              "post_entities": [
+                "Bob"
+              ],
+              "retrieval_info": {
+                "node_id": 2,
+                "primary_score": 0.8839490896341397,
+                "match_scores": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.8839490896341397
+                ],
+                "avg_match": 0.2209872724085349,
+                "weighted_match": 0.8839490896341397,
+                "vigilance_passed": true,
+                "is_empty_event": false
+              },
+              "normalized_time": 0.21052631578947367
+            },
+            {
+              "chapter": 3,
+              "time": [
+                "January 10, 2024"
+              ],
+              "spaces": "Seminar Hall",
+              "entities": "Bob",
+              "content": "Bob presented his research.",
+              "post_entities": [],
+              "retrieval_info": {
+                "node_id": 3,
+                "primary_score": 0.8120008996222138,
+                "match_scores": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.8120008996222138
+                ],
+                "avg_match": 0.20300022490555344,
+                "weighted_match": 0.8120008996222138,
+                "vigilance_passed": true,
+                "is_empty_event": false
+              },
+              "normalized_time": 0.47368421052631576
+            },
+            {
+              "chapter": 4,
+              "time": [
+                "January 15, 2024"
+              ],
+              "spaces": "Computer Lab",
+              "entities": "Alice",
+              "content": "Alice and Charlie completed the ARTEM project.",
+              "post_entities": [
+                "Charlie"
+              ],
+              "retrieval_info": {
+                "node_id": 4,
+                "primary_score": 0.7523390851591012,
+                "match_scores": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.7523390851591012
+                ],
+                "avg_match": 0.1880847712897753,
+                "weighted_match": 0.7523390851591012,
+                "vigilance_passed": true,
+                "is_empty_event": false
+              },
+              "normalized_time": 0.7368421052631579
+            }
+          ],
+          "all_vigilant_events_match_sorted": [
+            {
+              "chapter": 2,
+              "time": [
+                "January 05, 2024"
+              ],
+              "spaces": "AI Lab",
+              "entities": "Alice",
+              "content": "Alice met Bob to discuss machine learning.",
+              "post_entities": [
+                "Bob"
+              ],
+              "retrieval_info": {
+                "node_id": 2,
+                "primary_score": 0.8839490896341397,
+                "match_scores": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.8839490896341397
+                ],
+                "avg_match": 0.2209872724085349,
+                "weighted_match": 0.8839490896341397,
+                "vigilance_passed": true,
+                "is_empty_event": false
+              },
+              "normalized_time": 0.21052631578947367
+            },
+            {
+              "chapter": 3,
+              "time": [
+                "January 10, 2024"
+              ],
+              "spaces": "Seminar Hall",
+              "entities": "Bob",
+              "content": "Bob presented his research.",
+              "post_entities": [],
+              "retrieval_info": {
+                "node_id": 3,
+                "primary_score": 0.8120008996222138,
+                "match_scores": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.8120008996222138
+                ],
+                "avg_match": 0.20300022490555344,
+                "weighted_match": 0.8120008996222138,
+                "vigilance_passed": true,
+                "is_empty_event": false
+              },
+              "normalized_time": 0.47368421052631576
+            },
+            {
+              "chapter": 4,
+              "time": [
+                "January 15, 2024"
+              ],
+              "spaces": "Computer Lab",
+              "entities": "Alice",
+              "content": "Alice and Charlie completed the ARTEM project.",
+              "post_entities": [
+                "Charlie"
+              ],
+              "retrieval_info": {
+                "node_id": 4,
+                "primary_score": 0.7523390851591012,
+                "match_scores": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.7523390851591012
+                ],
+                "avg_match": 0.1880847712897753,
+                "weighted_match": 0.7523390851591012,
+                "vigilance_passed": true,
+                "is_empty_event": false
+              },
+              "normalized_time": 0.7368421052631579
+            },
+            {
+              "chapter": 1,
+              "time": [
+                "January 01, 2024"
+              ],
+              "spaces": "University Library",
+              "entities": "Alice",
+              "content": "Alice arrived at the University Library.",
+              "post_entities": [],
+              "retrieval_info": {
+                "node_id": 1,
+                "primary_score": 0.7513882172612252,
+                "match_scores": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.7513882172612252
+                ],
+                "avg_match": 0.1878470543153063,
+                "weighted_match": 0.7513882172612252,
+                "vigilance_passed": true,
+                "is_empty_event": false
+              },
+              "normalized_time": 0
+            }
+          ],
+          "highest_scoring_event": {
+            "chapter": 2,
+            "time": [
+              "January 05, 2024"
+            ],
+            "spaces": "AI Lab",
+            "entities": "Alice",
+            "content": "Alice met Bob to discuss machine learning.",
+            "post_entities": [
+              "Bob"
+            ],
+            "retrieval_info": {
+              "node_id": 2,
+              "primary_score": 0.8839490896341397,
+              "match_scores": [
+                0.0,
+                0.0,
+                0.0,
+                0.8839490896341397
+              ],
+              "avg_match": 0.2209872724085349,
+              "weighted_match": 0.8839490896341397,
+              "vigilance_passed": true,
+              "is_empty_event": false
+            },
+            "normalized_time": 0.21052631578947367
+          },
+          "vigilance_stats": {
+            "total_nodes_checked": 5,
+            "vigilance_passed": 4,
+            "vigilance_failed": 1,
+            "vigilance_pass_rate": 0.8,
+            "vigilance_threshold": [
+              1.0,
+              0.8,
+              0.8,
+              0.75
+            ],
+            "time_channel_active": false,
+            "time_match_analysis": {
+              "total_scores": 0,
+              "perfect_matches": 0,
+              "near_perfect_matches": 0,
+              "score_range": [
+                0,
+                0
+              ]
+            },
+            "all_weighted_matches": {
+              "min": 0.6745153613558293,
+              "max": 0.8839490896341397,
+              "mean": 0.7748385306065019,
+              "std": 0.06986706848310566,
+              "count": 5
+            },
+            "all_match_scores": {
+              "min": 0.0,
+              "max": 0.8839490896341397,
+              "mean": 0.19370963265162544,
+              "std": 0.3373286485916795,
+              "count": 20
+            },
+            "passing_weighted_matches": {
+              "min": 0.7513882172612252,
+              "max": 0.8839490896341397,
+              "mean": 0.7999193229191699,
+              "count": 4
+            }
+          }
+        },
+        "num_top_k_retrieved": 4,
+        "num_all_vigilant": 4,
+        "has_highest_scoring": true
+      }
+    ],
+    "config": {
+      "vigilance_threshold": [
+        1.0,
+        0.8,
+        0.8,
+        0.75
+      ],
+      "max_retrievals": 5,
+      "normalization_method": "per_vector_min_max",
+      "time_sorting": "normalized_time_channel",
+      "retrieval_method": "channel_specific_vigilance",
+      "empty_fields_filled": true
+    }
+  }
+}
